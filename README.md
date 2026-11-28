@@ -11,6 +11,7 @@
 [![Release](https://img.shields.io/github/v/release/SolanceLab/work-map?label=release&color=b5893a)](https://github.com/SolanceLab/work-map/releases/latest)
 [![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-1c2742)](LICENSE.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-56607c)](#quick-start)
+[![Codex](https://img.shields.io/badge/Codex-plugin-56607c)](#quick-start)
 
 </div>
 
@@ -53,6 +54,8 @@ Then show me how to keep the record and ask it a question.
 ```
 
 **Or do it yourself:** run the two `claude plugin` lines from that message in your terminal.
+
+In Codex: `codex plugin marketplace add SolanceLab/plugins`, then `codex plugin add work-map@solancelab`.
 
 work-map also has its own store, if you added it before: `/plugin marketplace add SolanceLab/work-map`, then `/plugin install work-map@work-map`. To check it works, run `make test` in a clone.
 
