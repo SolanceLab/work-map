@@ -1,14 +1,31 @@
-# work-map
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" width="100%" alt="work-map: why you decided it, one line away. Decided, open, shipped, why.">
+</picture>
+
+[Quick start](#quick-start) • [What's inside](#what-it-is) • [Support us](https://ko-fi.com/houseofsolance)
+
+[![Tests](https://img.shields.io/github/actions/workflow/status/SolanceLab/work-map/test.yml?branch=main&label=tests)](https://github.com/SolanceLab/work-map/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/SolanceLab/work-map?label=release&color=b5893a)](https://github.com/SolanceLab/work-map/releases/latest)
+[![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-1c2742)](LICENSE.md)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-56607c)](#quick-start)
+
+</div>
 
 Made by House of Solance · free for noncommercial use · credit required
 
 work-map answers what you decided, what is still open and what shipped, from the plain notes you already keep.
 
-<div align="center">
+> 🆕 **New in 0.5.2:** `decisions.py query` never cuts a match silently: it names every remaining match under `also matching`.
 
-🧭
+<table>
+<tr>
+<td width="42%"><img src="docs/card.jpg" width="100%" alt="An open logbook on a small wooden desk beside a lit lamp. Three loose papers, a folded note, a tag and a checklist, are each tied to a single line on the open page by a thin gold thread."></td>
+<td>
 
-*Every project leaves a trail. A decision in one note. A task in a list. A release that went out because of both. Each line made sense on the day it was written.*
+🧭 *Every project leaves a trail. A decision in one note. A task in a list. A release that went out because of both. Each line made sense on the day it was written.*
 
 *Weeks later, someone asks why it works this way. The answer is in there somewhere, split across files nobody connects. Your AI rereads everything, guesses, and sometimes undoes a choice you made for a good reason.*
 
@@ -16,9 +33,13 @@ work-map answers what you decided, what is still open and what shipped, from the
 
 *It only reads. Your notes stay plain text, in your folders, written by you.*
 
-</div>
+</td>
+</tr>
+</table>
 
 <p align="center"><img src="docs/how-it-works.svg" width="900" alt="Your notes hold one line per decision, task and release. work-map reads them and ties each line to the reason it exists. Asked why a release works the way it does, it follows the thread: the release, the decision it rested on with the words that made it, and the task still open."></p>
+
+**Contents:** [Quick start](#quick-start) · [What it is](#what-it-is) · [Where it fits](#where-it-fits) · [What you need](#what-you-need) · [Settings](#settings) · [Tools](#tools) · [Limits](#limits) · [How it works](#how-it-works) · [Credit and use](#credit-and-use) · [Licence](#licence) · [Support](#support)
 
 ## Quick start
 
@@ -39,7 +60,13 @@ work-map also has its own store, if you added it before: `/plugin marketplace ad
 
 A map of your work: decisions, pipeline items, tasks and ships, linked from tagged lines in plain markdown and JSON files. A standard-library Python tool reads the files and answers "what did we decide about this?", "what is open for this project?" and "what shipped, and on which decisions?". A skill teaches your agent to write the lines. The tool reads files only and writes nothing.
 
-**Where it fits.** work-map maps your work records (what you decided, planned, did and shipped), not your notes or your memories. For where you wrote something in your notes, use [vault-map](https://github.com/SolanceLab/vault-map); for one question across everything you have saved, [Antechamber](https://github.com/SolanceLab/antechamber), which can read work-map as its work shelf.
+## Where it fits
+
+work-map maps your work records (what you decided, planned, did and shipped), not your notes or your memories. For where you wrote something in your notes, use [vault-map](https://github.com/SolanceLab/vault-map); for one question across everything you have saved, [Antechamber](https://github.com/SolanceLab/antechamber), which can read work-map as its work shelf.
+
+**Fits** if you keep decisions, plans and releases as lines in plain notes and want to ask why one was made.
+
+**Overkill** if you keep no such notes, or have only a handful of decisions you can still remember.
 
 ## What you need
 

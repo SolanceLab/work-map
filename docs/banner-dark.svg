@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 280" width="1280" height="280" role="img" aria-label="work-map: why you decided it, one line away">
+  <rect width="1280" height="280" rx="18" fill="#141c30"/>
+  <rect x="10" y="10" width="1260" height="260" rx="12" fill="none" stroke="#c9a052" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g transform="translate(110,58)" fill="none" stroke="#fbf7ef" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M90 40 L90 160"/>
+    <path d="M90 40 C70 26 40 24 12 32 L12 150 C40 142 70 144 90 160 C110 144 140 142 168 150 L168 32 C140 24 110 26 90 40 Z"/>
+    <path d="M30 70 L72 70 M30 96 L72 96 M108 70 L150 70" stroke-width="4"/>
+    <path d="M108 100 C128 100 140 112 150 130" stroke="#c9a052"/>
+    <circle cx="108" cy="100" r="7" fill="#f1c56a" stroke="#c9a052"/>
+    <circle cx="150" cy="130" r="7" fill="#f1c56a" stroke="#c9a052"/>
+  </g>
+  <text x="340" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#fbf7ef" letter-spacing="1">work-map</text>
+  <line x1="880" y1="70" x2="880" y2="210" stroke="#c9a052" stroke-width="2"/>
+  <text x="912" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#d9cfbd">Why you decided it,</text>
+  <text x="912" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#d9cfbd">one line away.</text>
+  <text x="342" y="196" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#c9a052" letter-spacing="4">DECIDED · OPEN · SHIPPED · WHY</text>
+</svg>
